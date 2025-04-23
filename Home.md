@@ -1,0 +1,1 @@
+https://wiki.coreelec.org/remote:rr_bluetooth
